@@ -1,0 +1,197 @@
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    margin: 0;
+}
+
+body {
+    margin: 0 auto;
+min-height: 100vh;
+display: flex;
+flex-direction: column;
+}
+
+nav {
+    padding: 20px;
+    display: flex;
+}
+
+.logo {
+    font-family: "Mountains of Christmas", serif;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 28px;
+}
+
+.olListNav {
+    display: flex;
+    align-items: center;
+}
+
+.ul_list_nav {}
+
+.aNavText {
+    color: #383838;
+    text-decoration: none;
+    font-size: 20px;
+    font-family: sans-serif;
+    cursor: pointer;
+}
+
+.aNavText:hover {
+    color: blue;
+    text-decoration: underline;
+}
+
+
+
+/* FEATURED WORK */
+.featuredContainer{
+        align-self: center;
+            margin-bottom: 60px;
+
+                box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+.featuredInnerContainer{
+                padding: 40px;
+}
+
+
+        button.buttonProject {
+            background: blue;
+            border: 0;
+            color: white;
+            font-size: 16px;
+            padding: 14px;
+            border-radius: 8px;
+}
+
+.workImage {
+    width: 100%;
+    height: 400px;
+}
+
+/* button.buttonProject {
+    border-radius: 8px;
+    padding: 16px;
+    color: white;
+    background: blue;
+    border: 0;
+    font-size: 16px;
+} */
+
+
+/* FORMs */
+.contact-form {
+    width: 100%;
+    background-color: #ddd;
+    align-content: center;
+    text-align: center;
+    align-items: flex-end;
+    display: inline-grid;
+padding-bottom: 40px;
+}
+
+.contact-title {
+    font-size: 2em;
+    font-weight: 700;
+    margin-bottom: 0px;
+    font-family: math;
+}
+p.contact-description {
+    font-size: 20px;
+    font-family: monospace;
+    margin-bottom: 50px;
+}
+.inputFieldContainer {
+    justify-items: center;
+    display: inline-grid;
+    margin-bottom: 30px;
+    width: 100%;
+}
+
+.labelText {
+    font-size: 16px;
+    font-family: monospace;
+    margin-left: 5px;
+    justify-self: center;
+    width: 230px;
+    text-align: left;
+}
+
+.inputClass {
+    margin-top: 8px;
+    padding: 15px;
+    border-radius: 15px;
+    border: 2px solid #838383;
+    width: 200px;
+}
+
+.myButton{
+    justify-self: center;
+        background-color: purple;
+        border: 1.5px solid #383838;
+        margin-bottom: 20px;
+        color: #fff;
+    width: 230px;
+        height: 45px;
+        border-radius: 20px;
+        font-size: 16px;
+}
+
+
+footer{
+        margin-top: auto;
+
+}
+.footer-container {
+    width: 100%;
+    height: 40px;
+    align-self: center;
+    text-align: center;
+
+}
+
+
+@media screen and (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .olListNav {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .aNavText {
+        font-size: 17px;
+    }
+}
+
+/* SMALL MOBILE */
+
+@media screen and (max-width: 480px) {
+
+    nav {
+        padding: 15px 10px;
+    }
+
+    .logo {
+        font-size: 24px;
+    }
+
+    .olListNav {
+        gap: 12px;
+    }
+
+    .aNavText {
+        font-size: 15px;
+    }
+}

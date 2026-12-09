@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>Document</title>
+  </head>
+  <body>
+    <!-- My Nav -->
+    <nav>
+      <p class="logo">HUMBER Co.</p>
+
+      <ol class="olListNav">
+        <ul class="ul_list_nav">
+          <a class="aNavText" href="#Home">Home</a>
+        </ul>
+        <ul class="ul_list_nav">
+          <a class="aNavText" href="#About">About</a>
+        </ul>
+        <ul class="ul_list_nav">
+          <a class="aNavText" href="#project">Project</a>
+        </ul>
+        <ul class="ul_list_nav">
+          <a class="aNavText" href="#contact">Contact</a>
+        </ul>
+      </ol>
+    </nav>
+
+    <!-- FEATURED WORK -->
+
+    <div class="featuredContainer">
+      <img class="workImage" src="image/work.jpg" alt="Work Image" />
+      <div class="featuredInnerContainer">
+        <div class="courseName">
+          <p class="contact-title">Web Design</p>
+        </div>
+        <p class="contact-description">My Creative Portfolio</p>
+        <p>
+          a modern and responsive website which we created using the latest tech
+          stack of web devleopment
+        </p>
+        <button class="buttonProject">
+          <span class="viewProjectText">View Project</span>
+          <i class="fas fa-download"></i>
+        </button>
+      </div>
+    </div>
+
+    <!--  -->
+    <!-- contact form -->
+    <form action="POST">
+      <div class="contact-form">
+        <p class="contact-title">Get In Touch</p>
+        <p class="contact-description">
+          Have a question and want to work together? Send a message
+        </p>
+        <!-- TextField -->
+        <div class="inputFieldContainer">
+          <label class="labelText" for="name-input">Name</label>
+          <input
+            class="inputClass"
+            placeholder="Enter Fullname..."
+            type="text"
+            required
+          />
+        </div>
+        <div class="inputFieldContainer">
+          <label class="labelText" for="email-input">Email address</label>
+          <input
+            class="inputClass"
+            placeholder="Enter Email..."
+            required
+            type="text"
+          />
+        </div>
+        <div class="inputFieldContainer">
+          <label class="labelText" for="subject-input">Subject</label>
+          <input
+            class="inputClass"
+            placeholder="Enter Subject here..."
+            type="text"
+          />
+        </div>
+        <div class="inputFieldContainer">
+          <label class="labelText" for="message-input">Message</label>
+          <input
+            class="inputClass"
+            placeholder="Write your message here..."
+            type="text"
+          />
+        </div>
+        <button class="myButton">Submit</button>
+      </div>
+    </form>
+
+    <!-- // My Footer -->
+    <footer>
+      <div class="footer-container">
+        <p>Humber College &reg;</p>
+      </div>
+    </footer>
+  </body>
+</html>
