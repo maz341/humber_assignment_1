@@ -4,6 +4,6 @@
 
 ![Screenshot](image/screen_shot.png)
 
-# **\_\_**Mobile Screenshot**\_\_**
+# **\_\_**Mobile Screenshot**\_\_\_**
 
 ![Screenshot 2](image/responsive_screenshot.png)
