@@ -75,6 +75,10 @@ nav a:hover {
     margin-top: 15px;
 }
 
+.home-button:hover {
+    background-color: darkblue;
+}
+
 
 /* ABOUT */
 
@@ -113,11 +117,15 @@ nav a:hover {
 
 #search {
     width: 60%;
-    padding: 13px;
+    padding: 12px;
     border: 1px solid #ccc;
     border-radius: 5px;
-    margin-bottom: 30px;
+    margin: 20px;
     font-size: 16px;
+}
+
+#search:focus {
+    outline: 2px solid blue;
 }
 
 
@@ -145,11 +153,13 @@ nav a:hover {
 
 .project-card h3 {
     margin: 15px;
+    font-size: 21px;
 }
 
 .project-card p {
     margin: 15px;
     color: #666;
+    line-height: 1.5;
 }
 
 .project-card a {
@@ -169,6 +179,7 @@ nav a:hover {
 #noResults {
     display: none;
     margin-top: 30px;
+    color: #666;
 }
 
 
@@ -182,6 +193,10 @@ nav a:hover {
 
 .contact-form h2 {
     font-size: 30px;
+}
+
+.contact-form .description {
+    margin-bottom: 35px;
 }
 
 .inputFieldContainer {
@@ -207,6 +222,10 @@ nav a:hover {
     border-radius: 5px;
     font-size: 15px;
     font-family: Arial, sans-serif;
+}
+
+.inputFieldContainer textarea {
+    resize: vertical;
 }
 
 .contact-form button {
@@ -250,6 +269,7 @@ footer {
 
     nav {
         flex-direction: column;
+        gap: 10px;
     }
 
     nav ul {
@@ -287,6 +307,7 @@ footer {
 
     #search {
         width: 100%;
+        margin: 20px 0;
     }
 
     #Project {
