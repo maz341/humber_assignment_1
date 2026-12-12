@@ -3,114 +3,137 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Humber Co.</title>
+
     <link rel="stylesheet" href="style/style.css" />
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
-    />
 
     <link
       href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@400;700&display=swap"
       rel="stylesheet"
     />
-
-    <title>Document</title>
   </head>
+
   <body>
-    <!-- My Nav -->
+    <!-- NAVIGATION -->
+
     <nav>
       <p class="logo">HUMBER Co.</p>
 
-      <ol class="olListNav">
-        <ul class="ul_list_nav">
-          <a class="aNavText" href="#Home">Home</a>
-        </ul>
-        <ul class="ul_list_nav">
-          <a class="aNavText" href="#About">About</a>
-        </ul>
-        <ul class="ul_list_nav">
-          <a class="aNavText" href="#project">Project</a>
-        </ul>
-        <ul class="ul_list_nav">
-          <a class="aNavText" href="#contact">Contact</a>
-        </ul>
-      </ol>
+      <ul>
+        <li><a href="#Home">Home</a></li>
+        <li><a href="#About">About</a></li>
+        <li><a href="#Project">Projects</a></li>
+        <li><a href="#Contact">Contact</a></li>
+      </ul>
     </nav>
 
-    <!-- FEATURED WORK -->
+    <!-- HOME -->
 
-    <div class="featuredContainer">
-      <img class="workImage" src="image/work.jpg" alt="Work Image" />
-      <div class="featuredInnerContainer">
-        <div class="courseName">
-          <p class="contact-title">Web Design</p>
-        </div>
-        <p class="contact-description">My Creative Portfolio</p>
-        <p>
-          a modern and responsive website which we created using the latest tech
-          stack of web devleopment
-        </p>
-        <button class="buttonProject">
-          <span class="viewProjectText">View Project</span>
-          <i class="fas fa-download"></i>
-        </button>
-      </div>
-    </div>
+    <section id="Home">
+      <h1>Welcome to My Portfolio</h1>
 
-    <!--  -->
-    <!-- contact form -->
-    <form action="POST">
-      <div class="contact-form">
-        <p class="contact-title">Get In Touch</p>
-        <p class="contact-description">
-          Have a question and want to work together? Send a message
-        </p>
-        <!-- TextField -->
+      <p>
+        Hello! Welcome to my website. Here you can see my projects and learn
+        more about me.
+      </p>
+
+      <a href="#Project" class="home-button">View My Projects</a>
+    </section>
+
+    <!-- PROJECTS -->
+
+    <section id="Project">
+      <h2>My Projects</h2>
+
+      <p class="description">Here are some of the projects I have worked on.</p>
+
+      <input type="text" id="search" placeholder="Search projects..." />
+
+      <!-- JavaScript will add project cards here -->
+
+      <div class="project-container" id="projectContainer"></div>
+
+      <p id="noResults">No projects found.</p>
+    </section>
+
+    <!-- ABOUT -->
+
+    <section id="About">
+      <h2>About Me</h2>
+
+      <p>
+        I am a student learning HTML, CSS and JavaScript. I enjoy learning how
+        to create websites and improving my web development skills.
+      </p>
+    </section>
+    <!-- CONTACT FORM -->
+
+    <section id="Contact">
+      <form class="contact-form" id="contactForm">
+        <h2>Get In Touch</h2>
+
+        <p class="description">Have a question? Send me a message!</p>
+
         <div class="inputFieldContainer">
-          <label class="labelText" for="name-input">Name</label>
+          <label for="name">Name</label>
+
           <input
-            class="inputClass"
-            placeholder="Enter Fullname..."
             type="text"
+            id="name"
+            placeholder="Enter your name..."
             required
           />
         </div>
-        <div class="inputFieldContainer">
-          <label class="labelText" for="email-input">Email address</label>
-          <input
-            class="inputClass"
-            placeholder="Enter Email..."
-            required
-            type="text"
-          />
-        </div>
-        <div class="inputFieldContainer">
-          <label class="labelText" for="subject-input">Subject</label>
-          <input
-            class="inputClass"
-            placeholder="Enter Subject here..."
-            type="text"
-          />
-        </div>
-        <div class="inputFieldContainer">
-          <label class="labelText" for="message-input">Message</label>
-          <input
-            class="inputClass"
-            placeholder="Write your message here..."
-            type="text"
-          />
-        </div>
-        <button class="myButton">Submit</button>
-      </div>
-    </form>
 
-    <!-- // My Footer -->
+        <div class="inputFieldContainer">
+          <label for="email">Email Address</label>
+
+          <input
+            type="email"
+            id="email"
+            placeholder="Enter your email..."
+            required
+          />
+        </div>
+
+        <div class="inputFieldContainer">
+          <label for="subject">Subject</label>
+
+          <input
+            type="text"
+            id="subject"
+            placeholder="Enter subject..."
+            required
+          />
+        </div>
+
+        <div class="inputFieldContainer">
+          <label for="message">Message</label>
+
+          <textarea
+            id="message"
+            rows="5"
+            placeholder="Write your message..."
+            required
+          ></textarea>
+        </div>
+
+        <button type="submit">Submit</button>
+
+        <p id="formMessage"></p>
+      </form>
+    </section>
+
+    <!-- FOOTER -->
+
     <footer>
-      <div class="footer-container">
-        <p>Humber College &reg;</p>
-      </div>
+      <p>Humber College &reg;</p>
     </footer>
+
+    <script src="js/script.js"></script>
   </body>
 </html>
