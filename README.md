@@ -4,6 +4,8 @@
 
 ![Screenshot](image/screen_shot.png)
 
-# **\_\_**Mobile Screenshot**\_\_\_**
+# **Mobile Screenshot**
 
-![Screenshot 2](image/responsive_screenshot.png)
+<p align="center">
+  <img src="image/responsive_screenshot.png" width="300" alt="Mobile Screenshot">
+</p>
